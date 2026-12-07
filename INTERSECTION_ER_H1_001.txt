@@ -1,0 +1,10 @@
+INTERSECTION EXACTE E_R ET H1
+
+Dimension E_R = 3
+Dimension H1 = 6
+Dimension intersection = 0
+
+Coordonnees des vecteurs communs dans (R1,R2,R3) :
+
+Noyau rationnel verifie exactement.
+STATUT : CALCUL EXACT TERMINE
