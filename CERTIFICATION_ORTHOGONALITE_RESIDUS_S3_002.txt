@@ -1,0 +1,25 @@
+CERTIFICATION ORTHOGONALITE RESIDUS S3
+
+Calcul rationnel exact sur [-1/2,1/2]^3.
+
+Projection de M23 sur H1 :
+V4 = 6419/13824
+V5 = 44933/165888
+
+Matrice croisee H++ / g(H++) :
+Matrix([[0, 0], [0, 0]])
+
+Produits de M23 avec g(V4), g(V5) :
+Matrix([[0], [0]])
+
+<M23,g(M23)> = 0
+
+Gram exact des residus :
+Matrix([[3265450061/541776936960, 0, 0], [0, 3265450061/541776936960, 0], [0, 0, 3265450061/541776936960]])
+
+Norme carree commune = 3265450061/541776936960
+Rang du Gram = 3
+Determinant du Gram = 34820029863687619009718576981/159023585221330163224277246017536000
+
+Toutes les assertions exactes sont satisfaites.
+STATUT : CERTIFICATION EXACTE TERMINEE
