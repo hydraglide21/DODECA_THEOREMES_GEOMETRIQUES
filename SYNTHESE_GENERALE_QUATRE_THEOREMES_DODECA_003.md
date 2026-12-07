@@ -310,5 +310,5 @@ Principe de travail : conserver les fichiers existants, ne rien écraser, ne pas
 
 ---
 
-Fin de la synthèse générale — DODECA Géométrie — Version 002
+Fin de la synthèse générale — DODECA Géométrie — Version 003
 
