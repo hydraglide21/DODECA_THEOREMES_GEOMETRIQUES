@@ -1,0 +1,7 @@
+GRAM CROISE DES 39 TENSEURS
+Produits croises : 338
+Impairs en x : 338
+Integrales nulles : 338
+Integrales non nulles : 0
+Tous impairs : True
+Orthogonalite exacte : True
