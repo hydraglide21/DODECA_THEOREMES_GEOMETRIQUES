@@ -1,0 +1,42 @@
+CERTIFICAT DE STABILITE CUBIQUE
+Version 001
+
+SCRIPT :
+TEST_SYMETRIES_CUBIQUES_003.py
+
+BASE SOURCE :
+bases_cubiques_Eg_T2g_exactes.txt
+
+SHA256 DE LA BASE :
+265b708be06f96e05023890ead01ad2ea6b42ecf6739d516cafb28e366f392ee
+
+RECONSTRUCTION :
+Eg : 20 champs
+T2g : 39 champs
+
+FAMILLE Eg :
+Rang exact : 20
+Sx : 0 echec
+Sy : 0 echec
+Pxy : 0 echec
+Matrices testees : 48
+Matrices avec echec : 0
+RESULTAT : STABILITE EXACTE CONFIRMEE
+
+FAMILLE T2g :
+Rang exact : 39
+Sx : 0 echec
+Sy : 0 echec
+Pxy : 0 echec
+Matrices testees : 48
+Matrices avec echec : 0
+RESULTAT : STABILITE EXACTE CONFIRMEE
+
+BILAN :
+Eg : True, 0 echec
+T2g : True, 0 echec
+
+LES DEUX FAMILLES SONT STABLES
+SOUS LE GROUPE CUBIQUE.
+
+Calcul exact avec SymPy 1.14.0.
