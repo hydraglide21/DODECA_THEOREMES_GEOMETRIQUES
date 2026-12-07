@@ -1,0 +1,14 @@
+ACTION COMPLETE DE S3 SUR LES TROIS RESIDUS
+
+Les residus sont reconstruits par projections exactes.
+Les six permutations de S3 sont examinees.
+
+Permutation (0, 1, 2) : R1 -> R1 ; R2 -> R2 ; R3 -> R3 | metrique_preservee = True
+Permutation (0, 2, 1) : R1 -> R1 ; R2 -> R3 ; R3 -> R2 | metrique_preservee = True
+Permutation (1, 0, 2) : R1 -> R2 ; R2 -> R1 ; R3 -> R3 | metrique_preservee = True
+Permutation (1, 2, 0) : R1 -> R2 ; R2 -> R3 ; R3 -> R1 | metrique_preservee = True
+Permutation (2, 0, 1) : R1 -> R3 ; R2 -> R1 ; R3 -> R2 | metrique_preservee = True
+Permutation (2, 1, 0) : R1 -> R3 ; R2 -> R2 ; R3 -> R1 | metrique_preservee = True
+
+Six actions verifiees : True
+STATUT : ACTION COMPLETE VERIFIEE EXACTEMENT
