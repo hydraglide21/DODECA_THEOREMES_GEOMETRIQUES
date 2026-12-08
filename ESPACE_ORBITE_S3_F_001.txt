@@ -1,0 +1,18 @@
+ESPACE ORBITE S3 DE F
+
+Dimension de F : 4
+Nombre de générateurs d'orbite : 24
+Dimension de l'espace engendre : 8
+
+Rangs cumules pendant la construction :
+(0, 1, 2) : 4
+(0, 2, 1) : 4
+(1, 0, 2) : 7
+(1, 2, 0) : 7
+(2, 0, 1) : 8
+(2, 1, 0) : 8
+
+Rang apres ajout de toutes les images : 8
+Stabilite sous S3 : True
+Calculs exacts sur Q.
+STATUT : CALCUL EXACT TERMINE
