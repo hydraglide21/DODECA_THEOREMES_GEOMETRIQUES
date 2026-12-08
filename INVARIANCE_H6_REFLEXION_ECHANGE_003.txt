@@ -1,0 +1,33 @@
+INVARIANCE EXACTE DE H6
+Calcul en arithmetique rationnelle exacte
+
+REFLEXION :
+V1 appartient a H6 apres reflexion : True
+V2 appartient a H6 apres reflexion : True
+V3 appartient a H6 apres reflexion : True
+V4 appartient a H6 apres reflexion : True
+V5 appartient a H6 apres reflexion : True
+V6 appartient a H6 apres reflexion : True
+
+ECHANGE :
+V1 appartient a H6 apres echange : True
+V2 appartient a H6 apres echange : True
+V3 appartient a H6 apres echange : True
+V4 appartient a H6 apres echange : True
+V5 appartient a H6 apres echange : True
+V6 appartient a H6 apres echange : True
+
+H6 invariant par reflexion : True
+H6 invariant par echange : True
+
+MATRICE REFLEXION R6 :
+Matrix([[-1, 0, 0, 0, 0, 0], [0, -1, 0, 0, 0, 0], [0, 0, -1, 0, 0, 0], [0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, -1]])
+R6^2 = I : True
+
+MATRICE ECHANGE P6 :
+Matrix([[0, 0, 1, 0, 0, 0], [0, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1]])
+P6^2 = I : True
+
+R6 P6 = P6 R6 : True
+
+FIN DU TEST

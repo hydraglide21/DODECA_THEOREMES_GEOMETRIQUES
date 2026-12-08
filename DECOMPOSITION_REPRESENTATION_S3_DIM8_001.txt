@@ -1,0 +1,15 @@
+DECOMPOSITION DE LA REPRESENTATION S3 SUR L'ESPACE DE DIMENSION 8
+
+Dimension : 8
+Caractere identité : 8
+Caractere transposition : 2
+Caractere cycle de longueur 3 : -1
+
+Multiplicite triviale : 2
+Multiplicite signe : 0
+Multiplicite standard : 3
+
+Dimension verifiee : 2 + 0 + 2*3 = 8
+Relations des generateurs : PASS
+Calculs exacts sur Q.
+STATUT : DECOMPOSITION EXACTE TERMINEE
